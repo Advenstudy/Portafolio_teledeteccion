@@ -16,3 +16,8 @@ Identificar y validar una laguna estacional en Escalona (Toledo) que aparece apa
 * **Suelo seco exterior (rojo intenso):** 19,35 °C (+4,59 °C)
 
 **Diferencia total detectada:** 4,59 °C más fría en el centro de la laguna respecto al terreno agrícola circundante.
+## Comparativa visual
+
+| Ortofoto base (seca) | Sentinel-2 Invierno (color real) | Landsat 8 Térmico (LST) |
+| :---: | :---: | :---: |
+| ![Ortofoto seca](Ortofoto_seca.png) | ![Sentinel-2 Invierno](Sentinel2_Invierno.png) | ![Landsat 8 Térmico](Landsat8_termico.png) |
