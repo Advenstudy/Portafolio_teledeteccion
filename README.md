@@ -8,7 +8,7 @@ Actualmente estoy realizando mi Trabajo de Fin de Grado (TFG) en teledetección.
 
 ## Proyectos destacados
 
-*(Próximamente iré subiendo aquí mis primeros mapas y análisis)*
+* **[Detección de Humedal Estacional en Escalona (Toledo)](Escalona_Humedal_Estacional.md)** – Validación de una laguna temporal mediante teledetección térmica (Landsat 8) e imágenes ópticas (Sentinel-2) en Google Earth Engine.
 
 ---
 
