@@ -21,3 +21,6 @@ Identificar y validar una laguna estacional en Escalona (Toledo) que aparece apa
 | Ortofoto base (seca) | Sentinel-2 Invierno (color real) | Landsat 8 Térmico (LST) |
 | :---: | :---: | :---: |
 | ![Ortofoto seca](Ortofoto_seca.png) | ![Sentinel-2 Invierno](Sentinel2_Invierno.png) | ![Landsat 8 Térmico](Landsat8_termico.png) |
+## Perfil de temperatura superficial
+
+![Gradiente térmico LST](gradiente_termico.png)
