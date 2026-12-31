@@ -32,7 +32,6 @@ Una vez detectada la anomalía térmica y confirmada en color real, se realizó 
 - **Sensor:** Sentinel-2 (Copernicus `SR_HARMONIZED`, Nivel 2A) en Google Earth Engine, con un radio de recorte (*buffer*) de 3 km alrededor de la laguna.
 - **Índice utilizado (`MNDWI`):** Se aplicó el *Modified Normalized Difference Water Index* combinando la banda del **Verde (`B3`)** y la del **Infrarrojo de Onda Corta (`SWIR1` / `B11`)**: `(B3 - B11) / (B3 + B11)`. Se eligió frente al NDWI clásico porque reduce el ruido del asfalto de la carretera CM-543 y del suelo desnudo, resaltando únicamente el agua libre en superficie.
 - **Mediana estacional (`.median()`):** Se calculó la mediana de todas las imágenes limpias (con menos del 20 % de nubes) de **invierno** (`2025-12-01` a `2026-03-01`) y de **verano** (`2026-06-01` a `2026-09-01`). En lugar de usar una foto suelta de un día concreto, la mediana elimina nubes y evita falsos positivos por lluvias puntuales, mostrando el comportamiento real de cada estación.
-- **Comparativa justa:** Ambas estaciones se visualizaron con la misma escala de color (`min: -0.5, max: 0.5`) para que la interpretación visual sea exacta.
 - **Escala y paleta de color (`MNDWI`):** Ambas estaciones se visualizaron con el mismo rango (`min: -0.5, max: 0.5`) y la siguiente leyenda para garantizar una comparación visual exacta:
   - 🟥 **Rojo (`#d73027`, valores < 0):** Suelo seco, terreno agrícola o vegetación sin agua libre.
   - 🟨 **Amarillo / blanco (`#ffffbf`, valores ≈ 0):** Zonas de transición, humedad baja, asfalto (CM-543) o tejados.
