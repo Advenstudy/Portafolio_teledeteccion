@@ -42,7 +42,10 @@ Una vez detectada la anomalía térmica y confirmada en color real, se realizó 
 - **Verano (2026-06-01 a 2026-09-01):** En color real solo permanece la cicatriz seca de la cubeta, con tonos marrones similares al terreno agrícola circundante, y en el `MNDWI` la señal azul desaparece por completo pasando a tonos **rojos** (valores negativos).
 
 ### Comparativa visual (Invierno vs. Verano)
-
+| Invierno (2025-12-01 a 2026-03-01) | Verano (2026-06-01 a 2026-09-01) |
+| :---: | :---: |
+| ![Sentinel-2 Color Real Invierno](S2_Color_INvierno.png) | ![Sentinel-2 Color Real Verano](S2_Color_Verano.png) |
+| ![MNDWI Invierno](NDWI_invierno.png) | ![MNDWI Verano](NDWI_verano.png) |
 
 ### Conclusión
 El contraste entre la mediana de invierno y la de verano confirma que el humedal de Escalona es una **laguna estacional**: retiene agua libre de forma constante durante los meses fríos/húmedos y se seca por completo en verano.
